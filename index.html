@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Zach Chen - Portfolio</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="nav-brand">
+                <h1>Zach Chen</h1>
+                <div class="nav-glow"></div>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#projects" class="nav-link">Projects</a></li>
+                <li><a href="#skills" class="nav-link">Skills</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="nav-controls">
+                <button id="theme-toggle" class="theme-toggle">
+                    <span class="theme-icon">🌙</span>
+                </button>
+                <div class="hamburger" id="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section id="hero">
+            <div class="hero-background">
+                <div class="hero-particles"></div>
+                <div class="hero-gradient"></div>
+            </div>
+            <div class="hero-content">
+                <div class="hero-text">
+                    <h2 class="hero-title">
+                        <span class="hero-greeting">Hi, I'm</span>
+                        <span class="hero-name">Zach Chen</span>
+                    </h2>
+                    <p class="hero-subtitle">
+                        <span class="typing-text">Full Stack Engineer</span>
+                        <span class="typing-cursor">|</span>
+                    </p>
+                </div>
+                <div class="hero-buttons">
+                    <a href="#projects" class="btn btn-primary">
+                        <span>View Projects</span>
+                        <div class="btn-glow"></div>
+                    </a>
+                    <a href="https://github.com/zachxdc" class="btn btn-secondary" target="_blank">
+                        <span>GitHub</span>
+                        <div class="btn-glow"></div>
+                    </a>
+                </div>
+                <div class="scroll-indicator">
+                    <a href="#about" class="scroll-arrow-link">
+                        <div class="scroll-arrow"></div>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <section id="about">
+            <h2>About Me</h2>
+            <div class="about-content">
+                <p>I'm a passionate full-stack developer with expertise in cloud-native technologies, AI integration, and full-stack development. I specialise in building scalable applications using modern technologies like Kubernetes, React, and Python.</p>
+                
+                <div class="about-highlights">
+                    <div class="highlight-item">
+                        <h3>🚀 Cloud-Native Development</h3>
+                        <p>Experienced in Kubernetes, Docker, and container orchestration with projects like KubeGuard - an AI-powered security monitoring platform.</p>
+                    </div>
+                    
+                    <div class="highlight-item">
+                        <h3>🤖 AI Integration</h3>
+                        <p>Skilled in integrating AI services like Google Gemini for intelligent applications and automated decision-making systems.</p>
+                    </div>
+                    
+                    <div class="highlight-item">
+                        <h3>⚡ Modern Frontend</h3>
+                        <p>Expert in React, Next.js, TypeScript, and GraphQL for building performant, SEO-optimised web applications.</p>
+                    </div>
+                    
+                    <div class="highlight-item">
+                        <h3>🔧 Backend Development</h3>
+                        <p>Proficient in Go, Python, Node.js, and FastAPI for building robust APIs and microservices.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="projects">
+            <h2>Projects</h2>
+            <div class="projects-grid">
+                <div class="project-card">
+                    <h3>KubeGuard</h3>
+                    <p>AI-powered Kubernetes security monitoring platform that detects suspicious commands in containers using Google Gemini. Features real-time monitoring, AI-powered risk scoring, and interactive React dashboard.</p>
+                    <div class="tech-stack">
+                        <span>Go</span>
+                        <span>Python</span>
+                        <span>React</span>
+                        <span>TypeScript</span>
+                        <span>Kubernetes</span>
+                        <span>FastAPI</span>
+                    </div>
+                    <div class="project-links">
+                        <a href="https://github.com/zachxdc/kube-guard" target="_blank">GitHub</a>
+                        <a href="https://kube-guard-a4bs49wf2-zachs-projects-9379fc17.vercel.app/" target="_blank">Live Demo</a>
+                    </div>
+                </div>
+                
+                <div class="project-card">
+                    <h3>Apollo Image Explorer</h3>
+                    <p>Next.js 15 character explorer showcasing modern architecture with server-side rendering, optimized images, and minimal client-side JavaScript. Built with Rick & Morty GraphQL API.</p>
+                    <div class="tech-stack">
+                        <span>Next.js 15</span>
+                        <span>React</span>
+                        <span>TypeScript</span>
+                        <span>GraphQL</span>
+                        <span>Chakra UI</span>
+                        <span>Apollo Client</span>
+                    </div>
+                    <div class="project-links">
+                        <a href="https://github.com/zachxdc/apollo-image-explorer" target="_blank">GitHub</a>
+                        <a href="https://apollo-image-explorer.vercel.app/information" target="_blank">Live Demo</a>
+                    </div>
+                </div>
+                
+                <div class="project-card">
+                    <h3>Ads Checkout System</h3>
+                    <p>JavaScript-based e-commerce checkout system with dynamic pricing rules, customer-specific discounts, and flexible promotion handling. Features unit testing and modular architecture.</p>
+                    <div class="tech-stack">
+                        <span>JavaScript</span>
+                        <span>Node.js</span>
+                        <span>Jest</span>
+                        <span>ES6+</span>
+                    </div>
+                    <div class="project-links">
+                        <a href="https://github.com/zachxdc/ads-checkout-system" target="_blank">GitHub</a>
+                    </div>
+                </div>
+                
+                <div class="project-card">
+                    <h3>Price Calculator</h3>
+                    <p>Python-based price calculation system for e-commerce carts with JSON data handling, unit testing, and flexible pricing rules. Supports complex product options and discount calculations.</p>
+                    <div class="tech-stack">
+                        <span>Python</span>
+                        <span>JSON</span>
+                        <span>Unit Testing</span>
+                        <span>OOP</span>
+                    </div>
+                    <div class="project-links">
+                        <a href="https://github.com/zachxdc/price-calculator" target="_blank">GitHub</a>
+                    </div>
+                </div>
+                
+                <div class="project-card">
+                    <h3>React Todo Applications</h3>
+                    <p>Multiple React-based todo applications demonstrating modern frontend development practices, state management, and component architecture.</p>
+                    <div class="tech-stack">
+                        <span>React</span>
+                        <span>JavaScript</span>
+                        <span>CSS3</span>
+                        <span>HTML5</span>
+                    </div>
+                    <div class="project-links">
+                        <a href="https://github.com/zachxdc/todo-react" target="_blank">GitHub</a>
+                    </div>
+                </div>
+                
+                <div class="project-card">
+                    <h3>LeetCode Solutions</h3>
+                    <p>Comprehensive collection of algorithmic problem solutions with detailed explanations and multiple approaches for various difficulty levels.</p>
+                    <div class="tech-stack">
+                        <span>Python</span>
+                        <span>JavaScript</span>
+                        <span>Algorithms</span>
+                        <span>Data Structures</span>
+                    </div>
+                    <div class="project-links">
+                        <a href="https://github.com/zachxdc/leetcode" target="_blank">GitHub</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="skills">
+            <h2>Skills</h2>
+            <div class="skills-grid">
+                <div class="skill">Go</div>
+                <div class="skill">Python</div>
+                <div class="skill">JavaScript</div>
+                <div class="skill">TypeScript</div>
+                <div class="skill">React</div>
+                <div class="skill">Next.js</div>
+                <div class="skill">Node.js</div>
+                <div class="skill">Kubernetes</div>
+                <div class="skill">Docker</div>
+                <div class="skill">GraphQL</div>
+                <div class="skill">Apollo Client</div>
+                <div class="skill">FastAPI</div>
+                <div class="skill">Chakra UI</div>
+                <div class="skill">Git</div>
+                <div class="skill">Jest</div>
+                <div class="skill">Unit Testing</div>
+                <div class="skill">Algorithms</div>
+                <div class="skill">Data Structures</div>
+            </div>
+        </section>
+
+        <section id="contact">
+            <h2>Get In Touch</h2>
+            <p>I'm always interested in discussing new opportunities, collaborating on projects, or just having a chat about technology!</p>
+            <div class="contact-links">
+                <a href="mailto:zachxdc@gmail.com" class="contact-link">
+                    <span class="contact-icon">✉️</span>
+                    Email
+                </a>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Zach Chen. All rights reserved.</p>
+    </footer>
+
+    <script>
+        // Dark Mode Toggle
+        const themeToggle = document.getElementById('theme-toggle');
+        const themeIcon = document.querySelector('.theme-icon');
+        const body = document.body;
+
+        // Check for saved theme preference or default to dark mode
+        const currentTheme = localStorage.getItem('theme') || 'dark';
+        body.setAttribute('data-theme', currentTheme);
+        updateThemeIcon(currentTheme);
+
+        themeToggle.addEventListener('click', () => {
+            const currentTheme = body.getAttribute('data-theme');
+            const newTheme = currentTheme === 'light' ? 'dark' : 'light';
+            
+            body.setAttribute('data-theme', newTheme);
+            localStorage.setItem('theme', newTheme);
+            updateThemeIcon(newTheme);
+        });
+
+        function updateThemeIcon(theme) {
+            themeIcon.textContent = theme === 'light' ? '🌙' : '☀️';
+        }
+
+        // Mobile Navigation
+        const hamburger = document.getElementById('hamburger');
+        const navLinks = document.querySelector('.nav-links');
+
+        hamburger.addEventListener('click', () => {
+            hamburger.classList.toggle('active');
+            navLinks.classList.toggle('active');
+        });
+
+        // Smooth scrolling for navigation links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+
+        // Typing animation
+        const typingText = document.querySelector('.typing-text');
+        const texts = ['Gen AI Engineer', 'Full Stack Engineer', 'Lifelong Learner'];
+        let textIndex = 0;
+        let charIndex = 0;
+        let isDeleting = false;
+
+        function typeText() {
+            const currentText = texts[textIndex];
+            
+            if (isDeleting) {
+                typingText.textContent = currentText.substring(0, charIndex - 1);
+                charIndex--;
+            } else {
+                typingText.textContent = currentText.substring(0, charIndex + 1);
+                charIndex++;
+            }
+
+            let typeSpeed = isDeleting ? 50 : 100;
+
+            if (!isDeleting && charIndex === currentText.length) {
+                typeSpeed = 2000;
+                isDeleting = true;
+            } else if (isDeleting && charIndex === 0) {
+                isDeleting = false;
+                textIndex = (textIndex + 1) % texts.length;
+            }
+
+            setTimeout(typeText, typeSpeed);
+        }
+
+        // Start typing animation
+        setTimeout(typeText, 1000);
+
+        // Intersection Observer for animations
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('animate-in');
+                }
+            });
+        }, observerOptions);
+
+        // Observe all sections for animation
+        document.querySelectorAll('section').forEach(section => {
+            observer.observe(section);
+        });
+
+        // Parallax effect for hero background
+        window.addEventListener('scroll', () => {
+            const scrolled = window.pageYOffset;
+            const heroBackground = document.querySelector('.hero-background');
+            if (heroBackground) {
+                heroBackground.style.transform = `translateY(${scrolled * 0.5}px)`;
+            }
+        });
+    </script>
+</body>
+</html>
+
